@@ -1,0 +1,6 @@
+frontend/
+desktop/
+docs/
+tests/
+node_modules/
+*.min.js
